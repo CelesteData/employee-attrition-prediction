@@ -17,4 +17,4 @@ Data Visualization: Built visual dashboards to translate complex statistical out
 
 Technologies Used:
 
-python, pandas, numpy, sklearn, scipy, statsmodels, dmba, matplotlib
+python, pandas, numpy, sklearn, scipy, statsmodels, dmba, matplotlib, Power BI
